@@ -1,16 +1,26 @@
-public class RoboDefensivo extends Robo { //EXTENDS PARA HERDAR DO ROBO!
+public class RoboDefensivo extends Robo {
 
+    // Robô novo.
     public RoboDefensivo(int codigo, String nome, int ataque, int defesa) {
         super(codigo, nome, ataque, defesa);
     }
 
-    @Override //A REGRA EXCLUSIVA PARA ESSA SUBCLASSE
+    // Robô do banco
+    public RoboDefensivo(int codigo, String nome, int ataque, int defesa,
+                   int energia, int vitorias, int derrotas, int empates,
+                   int pontos, int combates) {
+        super(codigo, nome, ataque, defesa, energia, vitorias,
+              derrotas, empates, pontos, combates);
+    }
+
+    @Override
     public String getTipo() {
         return "Defensivo";
     }
 
-    @Override //A REGRA EXCLUSIVA PARA ESSA SUBCLASSE
-    public int reduzirDanoRecebido(int dano){
+    @Override
+    public int reduzirDanoRecebido(int dano) {
         return Math.max(2, dano - 3);
     }
+
 }

@@ -1,0 +1,3 @@
+Encapsulamento: Os atributos da classe Robo são privados (private) e só podem ser consultados ou modificados por métodos específicos, protegendo as regras do sistema.
+Reconstrução das subclasses: O RoboDAO utiliza a coluna tipo para identificar e recriar o robô como RoboOfensivo, RoboDefensivo ou RoboEquilibrado, recuperando também seus dados anteriores.
+Consistência dos dados: O banco armazena permanentemente as informações. Durante os combates, utilizamos commit() para confirmar as alterações e rollback() para desfazê-las caso ocorra algum erro, evitando atualizações parciais dos participantes.
